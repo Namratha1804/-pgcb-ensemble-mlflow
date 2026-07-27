@@ -2,3 +2,5 @@ venv/
 data/*.zip
 data/*.xlsx
 __pycache__/
+mlruns/
+mlflow.db
