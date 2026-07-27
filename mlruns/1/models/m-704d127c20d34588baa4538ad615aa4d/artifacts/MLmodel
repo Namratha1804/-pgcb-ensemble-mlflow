@@ -1,0 +1,23 @@
+artifact_path: file:///C:/Users/namra/OneDrive/Dokumente/pgcb-ensemble-mlflow/mlruns/1/models/m-704d127c20d34588baa4538ad615aa4d/artifacts
+flavors:
+  python_function:
+    env:
+      conda: conda.yaml
+      virtualenv: python_env.yaml
+    loader_module: mlflow.sklearn
+    model_path: model.skops
+    predict_fn: predict
+    python_version: 3.11.9
+  sklearn:
+    code: null
+    pickled_model: model.skops
+    serialization_format: skops
+    sklearn_version: 1.9.0
+    skops_trusted_types: null
+mlflow_version: 3.14.0
+model_id: m-704d127c20d34588baa4538ad615aa4d
+model_size_bytes: 70456458
+model_uuid: m-704d127c20d34588baa4538ad615aa4d
+prompts: null
+run_id: c782c3eeed1d4b3faf52bafa4e4b730a
+utc_time_created: '2026-07-26 23:29:17.797071'

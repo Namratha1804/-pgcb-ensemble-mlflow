@@ -1,0 +1,22 @@
+artifact_path: file:///C:/Users/namra/OneDrive/Dokumente/pgcb-ensemble-mlflow/mlruns/1/models/m-6618040cd1ee4b0cb753e1f7d2516036/artifacts
+flavors:
+  python_function:
+    data: model.ubj
+    env:
+      conda: conda.yaml
+      virtualenv: python_env.yaml
+    loader_module: mlflow.xgboost
+    python_version: 3.11.9
+  xgboost:
+    code: null
+    data: model.ubj
+    model_class: xgboost.sklearn.XGBRegressor
+    model_format: ubj
+    xgb_version: 3.2.0
+mlflow_version: 3.14.0
+model_id: m-6618040cd1ee4b0cb753e1f7d2516036
+model_size_bytes: 834260
+model_uuid: m-6618040cd1ee4b0cb753e1f7d2516036
+prompts: null
+run_id: 7db01227d502489ba0bc512eec8c6853
+utc_time_created: '2026-07-26 23:33:28.146328'

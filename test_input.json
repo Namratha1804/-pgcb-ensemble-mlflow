@@ -1,0 +1,6 @@
+{
+  "dataframe_split": {
+    "columns": ["generation_mw", "load_shedding", "gas", "liquid_fuel", "coal", "hydro", "solar", "wind", "india_bheramara_hvdc", "india_tripura", "india_adani", "nepal", "hour", "day_of_week", "month", "is_weekend", "is_peak", "demand_lag_1h", "demand_lag_24h", "demand_lag_168h", "demand_roll_mean_24h", "demand_roll_std_24h"],
+    "data": [[8104.0, 0.0, 4489.0, 0.0, 2139.0, 26.0, 0.0, 20.0, 910.0, 44.0, 476.0, 0.0, 0.0, 2.0, 1.0, 0.0, 0.0, 8480.0, 7617.0, 8548.0, 9062.666666666666, 1050.452021405754]]
+  }
+}
